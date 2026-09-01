@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# Sh-readme
-A description of the studyhub app
-=======
 [![Google-play](/assets/images/google_play_store.webp)](https://play.google.com/store/apps/details?id=com.eapp.elis)
 
 # Studyhub ke by _Plumace Tech_
@@ -317,4 +313,3 @@ This project is licensed under the MIT License – see the LICENSE file for deta
 [![Google-play](/assets/images/google_play_store.webp)](https://play.google.com/store/apps/details?id=com.eapp.elis)
 
 **Studyhub** – Your academic companion, always by your side.
->>>>>>> df63ccd (Studyhub description)
