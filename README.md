@@ -306,7 +306,7 @@ This project is licensed under the MIT License – see the LICENSE file for deta
 
 - All contributors, testers, and early adopters who helped shape Studyhub
 - The open-source community for the excellent libraries and tools used in this project
-- Paul Muiruri (https://pauloh.vercel.app) - _Lead developer_
+- Paul Muiruri (https://plumace.co.ke) - _Lead developer_
 
 ---
 
